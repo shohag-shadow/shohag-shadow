@@ -1,88 +1,57 @@
-<div align="center">
+# Md Shohag Showdagor
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Md%20Shohag%20Showdagor&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=CSE%20Graduate%20%7C%20Competitive%20Programmer%20%7C%20Software%20Engineer&descAlignY=60&descSize=16" alt="header" />
+Software engineer and competitive programmer. CSE graduate from HSTU, currently interning at w3 engineers.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Software+Engineer+Intern+%40+w3+engineers;CSE+Graduate+%40+HSTU;Vice+President+%40+Programmers+Arena;Codeforces+Specialist+%7C+1300%2B+problems+solved" alt="Typing SVG" />
-</a>
-
-<p>
-  <img src="https://hits.sh/github.com/shohag-shadow.svg?style=flat&label=Profile%20views&color=0e75b6" alt="profile views" />
-  <a href="https://github.com/shohag-shadow?tab=followers"><img src="https://img.shields.io/github/followers/shohag-shadow?style=flat&logo=github&label=Followers" alt="followers" /></a>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/md-shohag-showdagor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://codeforces.com/profile/shohag.shadow"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://www.codechef.com/users/shoha_shadow"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-  <a href="mailto:mdshohagshowdagor001@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/md-shohag-showdagor) · [Codeforces](https://codeforces.com/profile/shohag.shadow) · [CodeChef](https://www.codechef.com/users/shoha_shadow) · [Email](mailto:mdshohagshowdagor001@gmail.com)
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-```js
-const shohag = {
-  role: "Software Engineer Intern @ w3 engineers",
-  education: "B.Sc. in CSE, HSTU (graduated August 2026)",
-  club: "Vice President, Programmers Arena",
-  languages: ["C++", "Go", "Python", "JavaScript", "Java", "PHP"],
-  currentlyBuilding: "API-SHOHAG, an API client for VS Code",
-  openTo: "Full-time software engineer roles, remote welcome",
-};
-```
+I graduated in August 2026 with a B.Sc. in Computer Science and Engineering from Hajee Mohammad Danesh Science and Technology University (HSTU). Since September I have been a software engineer intern at w3 engineers, building APIs and full-stack apps with Go (Beego), React and Next.js, alongside developers working in Flask and Django.
 
-## 🚀 Featured Project
+I am also Vice President of Programmers Arena, the competitive programming club at HSTU, where I help run contests and workshops.
 
-**[API-SHOHAG](https://apishohag.netlify.app/)** is a VS Code extension for building and testing HTTP, WebSocket and gRPC requests. Collections are stored as plain JSON so teams can share them through Git. It comes with a sandboxed Node.js scripting engine, a CLI that produces JUnit and HTML reports for CI/CD, and a built-in MCP server so AI tools like Claude and Cursor can discover and run your requests. It also imports from Postman, HAR and OpenAPI.
+I am looking for a full-time software engineer role. Remote is fine.
 
-## 📌 Other Projects
+## Selected work
 
-<div align="center">
-  <a href="https://github.com/shohag-shadow/UMS-HSTU">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shohag-shadow&repo=UMS-HSTU&theme=tokyonight&hide_border=true" alt="UMS-HSTU" />
-  </a>
-  <a href="https://github.com/shohag-shadow/Routine-generator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shohag-shadow&repo=Routine-generator&theme=tokyonight&hide_border=true" alt="Routine Generator" />
-  </a>
-  <a href="https://github.com/shohag-shadow/competitive-code-refactor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shohag-shadow&repo=competitive-code-refactor&theme=tokyonight&hide_border=true" alt="Competitive Code Refactor" />
-  </a>
-</div>
+- **[AI Task Manager](https://github.com/shohag-shadow/ai_task_manager)**: task assistant built with LangChain and LangGraph, with tool calling, chat history and user verification.
+- **[GeoDjango](https://github.com/shohag-shadow/GeoDjangor)**: Django app for searching by geolocation, with semantic search on a vector database.
+- **[UMS-HSTU](https://github.com/shohag-shadow/UMS-HSTU)**: university management system in JavaScript, PHP and MySQL, with role-based access for admins, teachers and students.
+- **[Routine Generator](https://github.com/shohag-shadow/Routine-generator)**: JavaFX class scheduler that uses backtracking to assign teachers and rooms under constraints.
+- **[Competitive Code Refactor](https://github.com/shohag-shadow/competitive-code-refactor)**: VS Code extension that cleans up competitive programming code by removing macros and simplifying logic.
 
-## 🛠️ Tech Stack
+## GitHub activity
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shohag-shadow&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=c9d1d9&area=true&area_color=58a6ff&hide_border=true&hide_title=true">
+  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shohag-shadow&bg_color=ffffff&color=24292f&line=0969da&point=24292f&area=true&area_color=0969da&hide_border=true&hide_title=true" width="100%">
+</picture>
 
-![C++](https://skillicons.dev/icons?i=cpp) ![Go](https://skillicons.dev/icons?i=go) ![Python](https://skillicons.dev/icons?i=py) ![JavaScript](https://skillicons.dev/icons?i=js) ![Java](https://skillicons.dev/icons?i=java) ![PHP](https://skillicons.dev/icons?i=php)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shohag-shadow&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff">
+    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shohag-shadow&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=24292f&icon_color=0969da" height="160">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shohag-shadow&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9">
+    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shohag-shadow&layout=compact&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=24292f" height="160">
+  </picture>
+</p>
 
-![React](https://skillicons.dev/icons?i=react) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Flask](https://skillicons.dev/icons?i=flask) ![Django](https://skillicons.dev/icons?i=django) ![MySQL](https://skillicons.dev/icons?i=mysql)
+## Competitive programming
 
-![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode)
+- Divisional Champion, ICPC 2025 (Dhaka Regional participant)
+- Champion, RDCPC 2024 and 2025
+- 1st place, Intra HSTU Programming Contest 2023
+- NCPC 2023 finalist
+- Codeforces Specialist (max rating 1586), CodeChef 3 star (max rating 1680)
+- 1,300+ problems solved across Codeforces and CodeChef
 
-</div>
+## Stack
 
-## 🏆 Competitive Programming
-
-- 🥇 Divisional Champion, ICPC 2025 (Dhaka Regional participant)
-- 🥇 Champion, RDCPC 2024 and 2025
-- 🥇 1st place, Intra HSTU Programming Contest 2023
-- 🎖️ NCPC 2023 Finalist
-- ⭐ Codeforces Specialist (max rating 1586) and CodeChef 3 star (max rating 1680)
-- ✅ 1300+ problems solved across Codeforces and CodeChef
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shohag-shadow&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shohag-shadow&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=shohag-shadow&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="footer" />
+**Languages:** C++, Go, Python, JavaScript, Java, PHP  
+**Web:** React, Next.js, Node.js, Beego, Flask, Django, REST APIs  
+**Data and AI:** MySQL, vector databases, LangChain, LangGraph  
+**Tools:** Git, GitHub, VS Code
