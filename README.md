@@ -24,21 +24,7 @@ I am looking for a full-time software engineer role. Remote is fine.
 
 ## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shohag-shadow&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=c9d1d9&area=true&area_color=58a6ff&hide_border=true&hide_title=true">
-  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shohag-shadow&bg_color=ffffff&color=24292f&line=0969da&point=24292f&area=true&area_color=0969da&hide_border=true&hide_title=true" width="100%">
-</picture>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shohag-shadow&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff">
-    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shohag-shadow&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=24292f&icon_color=0969da" height="160">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shohag-shadow&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9">
-    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shohag-shadow&layout=compact&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=24292f" height="160">
-  </picture>
-</p>
+![GitHub metrics](github-metrics.svg)
 
 ## Competitive programming
 
