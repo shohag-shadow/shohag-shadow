@@ -10,7 +10,7 @@ Software engineer and competitive programmer. CSE graduate from HSTU, currently 
 
 I graduated in August 2026 with a B.Sc. in Computer Science and Engineering from Hajee Mohammad Danesh Science and Technology University (HSTU). Since September I have been a software engineer intern at w3 engineers, building APIs and full-stack apps with Go (Beego), React and Next.js, alongside developers working in Flask and Django.
 
-I am also Vice President of Programmers Arena, the competitive programming club at HSTU, where I help run contests and workshops.
+I was also Vice President of Programmers Arena, the competitive programming club at HSTU, where I help run contests and workshops.
 
 I am looking for a full-time software engineer role. Remote is fine.
 
